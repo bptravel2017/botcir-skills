@@ -1,0 +1,14 @@
+{
+  "name": "botcir-cli",
+  "version": "0.4.0",
+  "private": true,
+  "bin": {
+    "botcir": "skills/botcir/scripts/botcir.mjs"
+  },
+  "files": [
+    "skills/botcir"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
