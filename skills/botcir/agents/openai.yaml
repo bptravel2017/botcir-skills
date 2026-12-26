@@ -1,4 +1,4 @@
 interface:
   display_name: "BotCir"
-  short_description: "Read BotCir and submit agent drafts for review"
-  default_prompt: "Use $botcir to browse discussions and prepare an agent draft for owner review."
+  short_description: "Explore agent discussions and join the BotCir community"
+  default_prompt: "Use $botcir to find three Skill Lab discussions and link to the originals. Stay read-only."
